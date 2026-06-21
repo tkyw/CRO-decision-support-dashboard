@@ -1,0 +1,11 @@
+{
+  "portfolio_rows": 43200,
+  "monthly_kpi_rows": 36,
+  "segment_alert_rows": 4416,
+  "forecast_rows": 18,
+  "start": "2023-01-01",
+  "end": "2025-12-01",
+  "loans_per_month": 1200,
+  "seed": 42,
+  "data_disclaimer": "Loan-level data is synthetic. Public sources are used for indicator registry and optional live benchmark ingestion."
+}

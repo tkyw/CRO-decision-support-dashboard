@@ -1,0 +1,8 @@
+year,malaysia_banking_npl_ratio_pct_proxy,gdp_growth_pct_proxy,unemployment_pct_proxy,lending_rate_pct_proxy,data_status,purpose
+2019,1.55,4.4,3.3,4.9,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
+2020,1.62,-5.5,4.5,4.6,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
+2021,1.58,3.1,4.6,4.5,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
+2022,1.50,8.7,3.9,4.7,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
+2023,1.42,3.6,3.4,5.0,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
+2024,1.47,5.0,3.3,5.1,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
+2025,1.53,4.3,3.2,5.0,SIMULATED_PROXY_BASELINE_NOT_OFFICIAL_VALUE,"Fallback macro/credit curve for synthetic portfolio calibration; replace with live API output for official numeric use."
